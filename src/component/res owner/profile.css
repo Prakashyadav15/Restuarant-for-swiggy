@@ -1,0 +1,37 @@
+.pro{
+    color:black;
+    background: white;
+    padding:10px 10px;
+    border-radius: 10px;
+}
+.pro h3{
+    padding-left: 10px;;
+    margin-bottom: 24px;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 16px;
+}
+.pro-cont{
+    border:1px solid #e2e8f0;
+    border-radius: 10px;
+    padding-left: 10px;
+}
+.details-pro{
+    color:grey;
+    font-weight: bold;
+}
+.but-logout{
+    display:flex;
+    justify-content: flex-end;
+    padding-right: 10px;
+    padding-bottom: 10px;
+}
+.logout-pro{
+    border:none;
+    background-color: orange;
+    color:white;
+    font-weight: bold;
+    border-radius: 5px;
+    padding: 5px;
+    cursor:pointer;
+
+}

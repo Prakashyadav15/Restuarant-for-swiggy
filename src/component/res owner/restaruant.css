@@ -1,0 +1,76 @@
+.res-form{
+    width:45%;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: white;
+    padding:10px;
+    padding-left: 20px;
+    border-radius: 10px;
+    margin-left: 150px;
+}
+
+.res-bg{ 
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-image:linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url("c:\Users\praka\Downloads\resimage.jpeg");
+    background-size: cover;
+    height:100vh;
+}  
+.res-int{
+    border: 1px solid grey;
+    width:93%;
+    height:33px;
+    margin-top:3px;
+    border-radius: 7px;
+    outline:none;
+    padding:4px;
+    border-color:rgba(187, 183, 183, 0.968);
+} 
+.label{
+    font-size:14px;
+    color:rgb(68, 67, 67);
+    margin-top:10px;
+}
+.text-pa{
+    font-size: 10px;
+    color:green;
+}
+.location-button{
+    background-color: orange;
+    color:white;
+    border-radius: 7px;
+    border:none;
+    width:95%;
+    height:33px;
+}
+.save-but{
+    background-color: orange;
+    color:white;
+    border-radius: 7px;
+    border:none;
+    width:95%;
+    height:33px;
+    margin-top:10px;
+}
+.addyour{
+    margin:0px;
+    font-size: 30px;
+    color:white;
+    text-align: center;
+    margin-bottom: 7px;
+}
+@media screen and (min-width:770px){
+    .res-form{
+    width:45vh;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: white;
+    padding:10px;
+    padding-left: 20px;
+    border-radius: 15px;;
+}
+}

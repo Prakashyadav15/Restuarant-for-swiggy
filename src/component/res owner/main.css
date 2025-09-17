@@ -1,0 +1,139 @@
+.main-bg {
+    color: #e6edf3;  
+    min-height:100vh;         
+    display:flex;     
+    flex-direction: row;
+    justify-content: flex-start;
+}
+.dash {
+  background-color: #121822;
+  position: fixed;
+  width: 230px; /* Add this line */
+  min-height: 100%;
+  margin: 0px;
+  margin-bottom: 2.5rem;
+  padding: 15px;
+ 
+}
+
+.dash h6 {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #7d8590;         
+  letter-spacing: 0.5px;
+}
+
+.dash h3 {
+  margin: 0.25rem 0 0 0;
+  margin-left:10px;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #e6edf3;        
+}
+.overview {
+    background: #1E2A3B;
+    background-size: cover;
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    min-height: 100vh;
+    padding-top: 10px;
+    padding-left: 20px;
+    box-sizing: border-box;
+}
+
+.overview h6 {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #e6edf3;       
+}
+.menu:hover{
+     background-color:#1E2A3B;
+     cursor:pointer;
+}
+.menu{
+    color:white;
+    display: block;  
+    padding: 1rem 1.5rem; /* Add padding for vertical and horizontal space */
+    border-radius: 8px;   /* Optional: For rounded corners like in the image */
+    transition: background-color 0.2s; 
+           
+}
+.menu-div {
+  margin-top: 20px;
+  display:flex;
+  flex-direction:column;
+  justify-content: space-between;
+  min-height: 86vh;
+}
+
+.nav-item {
+  color: var(--primary-text);
+  display: block;
+  padding: 0.9rem 1.2rem;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+  cursor: pointer;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.nav-item:hover {
+  background-color:#334155 ;
+}
+
+.nav-item.active {
+  background-color: #334155;
+  color: white;
+}
+
+.submenu {
+  margin-top: 0.25rem;
+  margin-left: 1.5rem;
+  padding-left: 1rem;
+  border-left: 2px solid rgb(91, 93, 94);
+}
+
+.submenu-item {
+  color: var(--secondary-text);
+  display: block;
+  padding: 0.7rem 1.5rem;
+  border-radius: 6px;
+  transition: background-color 0.2s, color 0.2s;
+  cursor: pointer;
+}
+
+.submenu-item:hover {
+  background-color: #2a384b;
+  color: var(--primary-text);
+}
+
+.submenu-item.active {
+  background-color: #334155;
+  color: var(--primary-text);
+  font-weight: bold;
+}
+
+.overview-content {
+    margin-top: 1.5rem;
+    padding: 2rem;
+    background-color: var(--sidebar-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    min-height: 200px;
+}
+.orders{
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.cont{
+    background-color: white;
+    color:black;
+    padding:20px;
+    height:7vh;
+    padding-top:0px;
+    border-radius: 10px;
+}

@@ -1,24 +1,19 @@
-import logo from './logo.svg';
-import './App.css';
+import Owner from "./component/res owner/registration";
+import Sign from "./component/res owner/sign";
+import Main from "./component/res owner/main";
+import Restaurant from "./component/res owner/restaurant";
+import { BrowserRouter,Route,Routes} from "react-router-dom";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+   <BrowserRouter>
+     <Routes>
+      <Route path="/reg" element={<Sign/>}/>
+      <Route path="/" element={<Owner/>}/>
+      <Route path="/restaurant" element={<Restaurant/>}/>
+      <Route path="/main" element={<Main/>}/>
+     </Routes> 
+   </BrowserRouter>
   );
 }
 
